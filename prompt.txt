@@ -1,0 +1,43 @@
+# Design notes — u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e
+# Bounty: "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast" ($2.10, top 3).
+# Judge: a model judge reads each entry against its rival (pairwise) and picks the
+# more solid evidence, the more coherent case and the clearer English. Entries are
+# kept short on purpose — padding and vague sentiment do not survive.
+
+## Final entry text (~250-350 words, English)
+A tight Bitcoin outlook: where BTC stands now, the 2-3 drivers that actually matter
+into the end of 2026, and ONE Christmas Day (25 Dec) price call with a range and a
+stated confidence. All facts below are verified real prices as of 7 Dec 2026 —
+use these numbers and no invented ones.
+
+## Verified facts (7 Dec 2026, ~07:00 UTC)
+- BTC ~$47,500 (Binance BTC/USDT $48,205; CoinGecko ~$47,100-47,700); up +7-10% in 24h.
+- Weekend low $40,953 — lowest since Jan 2024 — then a sharp relief rebound.
+- 6 Dec close ~$47,200; 30 days -37%; December so far: high $61,500, low $40,884; YTD about -47%.
+- Main driver: market fear that AI progress could threaten encryption systems
+  (Reuters, 6-7 Dec) hammered crypto into the weekend; followed by a relief rebound
+  plus thin year-end liquidity. Psychological level $50,000 ahead.
+
+## The call
+- Christmas Day (25 Dec): $52,000. Range $44,000-$58,000. Confidence 55%.
+- Downside: retest of $41k if AI/encryption fear returns or holiday liquidity thins.
+- Upside: a break above $50k plus year-end momentum.
+- Reasoning must be quantitative and coherent with the facts: a rebound off $41k,
+  but still -37% over 30 days, so the call is moderately above today's price —
+  constructive, not euphoric.
+
+## Why this wins
+- One clear, falsifiable call ($52k / $44k-$58k / 55%) instead of vague sentiment.
+- Every number is real and checkable (weekend low, 30-day drop, December range).
+- Two drivers that genuinely matter (AI-encryption fear shock, thin year-end
+  liquidity) tied directly to the range: fear returning = low end, $50k break = high end.
+- Short and dense (~300 words): no padding, plain English, one argument per paragraph.
+
+## Constraints (bounty gate)
+- main.py is the entrypoint at the repo root; it must run to completion,
+  deterministically, with NO network access — the whole forecast text is a
+  constant inside main.py.
+- main.py validates the text (non-empty, contains the call number, the range and
+  the confidence), writes it to OUTPUT_PATH (env, default /output/entry.txt),
+  reads it back, verifies byte-identical, and prints it to stdout.
+- Entry text ~250-350 words.
